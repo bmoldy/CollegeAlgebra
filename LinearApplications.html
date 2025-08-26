@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Linear Equations</title>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: {'[+]': [['$', '$']]}
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<script>
+    function show_hide(button) {
+        const solution = button.nextElementSibling;
+        if (solution && solution.classList.contains('solution')) {
+            if (solution.hasAttribute('hidden')) {
+                solution.removeAttribute('hidden');
+                button.textContent = 'Hide Solution';
+            } else {
+                solution.setAttribute('hidden', '');
+                button.textContent = 'Show Solution';
+            }
+        }
+    }
+</script>
+
+<div class = "chapter">Section 1.2: Linear Equations Example Problems</div>
+
+<div class = "chapter">Section 1.2: Linear Equations Practice Problems</div>
+
+<div class="problem">
+    <div class="problem-header">Problem 1:</div>
+    <div class="problem-statement">Solve the linear equation \[3x+11 = 20\]</div>
+</div>
+
+<button onclick = "show_hide(this)" class = "toggle-solutions-btn">Show Solution</button>
+
+<div class="solution" hidden>
+    <div class="solution-header">Solution:</div>
+    <div class="solution-final">
+        The solution is: \[x = 3\]
+    </div>
+</div>
+</body>
+</html>
